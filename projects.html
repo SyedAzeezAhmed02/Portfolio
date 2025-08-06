@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Syed Azeez Ahmed</title>
+  <meta name="description" content="Projects by Syed Azeez Ahmed." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Syed Azeez Ahmed</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
+    <ul id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button id="themeToggle" type="button" onclick="toggleTheme()">🌓</button></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Projects</h1>
+      <p class="muted">Coursework, internships, and personal learning.</p>
+    </header>
+
+    <div class="cards">
+      <article class="card">
+        <img src="assets/real-estate.jpg" alt="" onerror="this.style.display='none'">
+        <h3>Real Estate Management System (Java Desktop)</h3>
+        <p class="muted">Jan 2023 – Mar 2023</p>
+        <p>Property management with admin & user modules. Java + OOP, GUI with Swing/JavaFX.</p>
+        <ul class="mini">
+          <li>Modular design with clear MVC separation</li>
+          <li>Improved manual workflows by ~80%</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <img src="assets/banking-bot.jpg" alt="" onerror="this.style.display='none'">
+        <h3>Banking Bot (Python, NLP)</h3>
+        <p class="muted">May 2022 – Jun 2022</p>
+        <p>Automated common banking queries using NLTK + Pandas, ~85% accuracy in testing.</p>
+        <ul class="mini">
+          <li>Intent classification + rule-based failover</li>
+          <li>Reduced agent workload</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Syed Azeez Ahmed.</p>
+    <p><a href="mailto:syazeez5229@gmail.com">Email</a> • <a href="https://www.linkedin.com/in/syedazeezahmed/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

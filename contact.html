@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Syed Azeez Ahmed</title>
+  <meta name="description" content="Contact Syed Azeez Ahmed." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Syed Azeez Ahmed</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
+    <ul id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><button id="themeToggle" type="button" onclick="toggleTheme()">🌓</button></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Contact</h1>
+      <p>Email: <a href="mailto:syazeez5229@gmail.com">syazeez5229@gmail.com</a> &middot; LinkedIn: <a href="https://www.linkedin.com/in/syedazeezahmed/" target="_blank" rel="noopener">syedazeezahmed</a></p>
+    </header>
+
+    <!-- Simple 'mailto:' form (no backend). You can replace action with Formspree/Netlify later. -->
+    <form class="contact-form" action="mailto:syazeez5229@gmail.com" method="post" enctype="text/plain">
+      <label> Your Name
+        <input name="name" required>
+      </label>
+      <label> Your Email
+        <input name="email" type="email" required>
+      </label>
+      <label> Message
+        <textarea name="message" rows="6" required></textarea>
+      </label>
+      <button type="submit" class="btn">Send</button>
+    </form>
+
+    <p class="muted small">
+      Tip: For a professional form without opening the email client, sign up for Formspree or Netlify Forms and replace the form <code>action</code> URL.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Syed Azeez Ahmed.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
